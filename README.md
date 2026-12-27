@@ -23,7 +23,7 @@ Simple apps that leave your data alone: no accounts, no ads, no tracking.
 
 - [**Moderate**](https://getmoderate.app/): private drink tracker for iPhone · [App Store](https://apps.apple.com/us/app/moderate-drink-tracker/id6827992544)
 - [**Tooner**](https://guitartooner.app/): guitar tuner for iPhone and iPad · [App Store](https://apps.apple.com/us/app/tooner-guitar-tuner/id6838060898)
-- [**Ironplan**](https://ironplan.brendanchamberlain.com/): adaptive weight training for iPhone, iPad and Apple Watch · coming soon
+- [**Ironplan**](https://ironplan.brendanchamberlain.com/): adaptive weight training for iPhone, iPad and Apple Watch · [App Store](https://apps.apple.com/us/app/ironplan-weight-training/id6840614747)
 
 More at [dev.brendanchamberlain.com](https://dev.brendanchamberlain.com/).
 
